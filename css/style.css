@@ -422,7 +422,7 @@ html {
    /* MAIN SECTION SPACING */
 
 main > section:not(.hero-section) {
-    padding: 72px 0 0;
+    padding: 70px 0 0;
 }
 
    /* SECTION NAVIGATION OFFSET */
